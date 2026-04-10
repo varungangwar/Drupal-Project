@@ -1,0 +1,25 @@
+uuid: e18894ec-0926-46a6-8527-52285ffa3532
+langcode: en
+status: false
+dependencies:
+  content:
+    - 'block_content:primary_block:d360fabf-cba0-42c2-b530-2c4118ee761e'
+  module:
+    - block_content
+  theme:
+    - moderncreative
+id: moderncreative_wanttoworkwithus
+theme: moderncreative
+region: header
+weight: -16
+provider: null
+plugin: 'block_content:d360fabf-cba0-42c2-b530-2c4118ee761e'
+settings:
+  id: 'block_content:d360fabf-cba0-42c2-b530-2c4118ee761e'
+  label: 'Want to work with us'
+  label_display: visible
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

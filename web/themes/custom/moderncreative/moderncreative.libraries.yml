@@ -1,0 +1,24 @@
+global-styles:
+  css:
+    theme:
+      css/style.css: {}
+      
+hero:
+  css:
+    theme:
+      css/style.css: {}
+
+skills:
+  css:
+    theme:
+      css/style.css: {}
+   
+growth:
+  css:
+    theme:
+      css/style.css: {}      
+testimonials:
+  js:
+    components/testimonials/testimonials.js: {}
+  dependencies:
+    - core/jquery

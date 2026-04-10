@@ -1,0 +1,25 @@
+uuid: 3a3a05a2-c336-4447-8d74-ad17cd41257c
+langcode: en
+status: false
+dependencies:
+  content:
+    - 'block_content:our_creative:fe23eef0-84fc-44ed-8231-29e12816002b'
+  module:
+    - block_content
+  theme:
+    - moderncreative
+id: moderncreative_ourcreative
+theme: moderncreative
+region: header
+weight: -16
+provider: null
+plugin: 'block_content:fe23eef0-84fc-44ed-8231-29e12816002b'
+settings:
+  id: 'block_content:fe23eef0-84fc-44ed-8231-29e12816002b'
+  label: 'Our Creative'
+  label_display: visible
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

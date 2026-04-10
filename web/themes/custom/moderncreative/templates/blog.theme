@@ -1,0 +1,13 @@
+<?php
+
+function yourtheme_theme($existing, $type, $theme, $path) {
+  return [
+    'blog_component' => [
+      'variables' => [
+        'title' => NULL,
+        'items' => [],
+      ],
+      'template' => 'blog',
+    ],
+  ];
+}

@@ -1,0 +1,9 @@
+name: Blog Section
+description: Blog component with cards
+props:
+  type: object
+  properties:
+    title:
+      type: string
+    items:
+      type: array
